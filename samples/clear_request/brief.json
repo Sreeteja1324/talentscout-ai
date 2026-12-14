@@ -1,0 +1,82 @@
+{
+  "role": "Data Analyst",
+  "location": "Hyderabad",
+  "jobs_analyzed": 30,
+  "employers": [
+    "Apex Group",
+    "Carbynetech",
+    "Cohere Health",
+    "DAZN",
+    "Diversey",
+    "Dr Reddys Laboratories",
+    "Entain",
+    "GCC India",
+    "HSBC",
+    "Insight Global",
+    "Loyalty Juggernaut, Inc",
+    "Microsoft Corporation",
+    "Not specified",
+    "Novartis",
+    "Orbital",
+    "Parexel",
+    "PrimeTalentBridge",
+    "Redwood Software",
+    "Seismic",
+    "State Street",
+    "Syrencloud",
+    "Technogen India PvtLtd",
+    "TriNet",
+    "Tribute Technology",
+    "UnitedHealth Group",
+    "Wipro",
+    "Zeta Global"
+  ],
+  "top_skills": [
+    {
+      "skill": "Python",
+      "mentions": 2,
+      "share_pct": 6.7
+    },
+    {
+      "skill": "Excel",
+      "mentions": 2,
+      "share_pct": 6.7
+    },
+    {
+      "skill": "Communication",
+      "mentions": 2,
+      "share_pct": 6.7
+    },
+    {
+      "skill": "Power BI",
+      "mentions": 2,
+      "share_pct": 6.7
+    },
+    {
+      "skill": "SQL",
+      "mentions": 1,
+      "share_pct": 3.3
+    },
+    {
+      "skill": "AWS",
+      "mentions": 1,
+      "share_pct": 3.3
+    },
+    {
+      "skill": "Spark",
+      "mentions": 1,
+      "share_pct": 3.3
+    }
+  ],
+  "salary": {
+    "median_estimate": 1150000,
+    "min_estimate": 650000,
+    "max_estimate": 2550000,
+    "currency": "INR",
+    "sample_size": 3,
+    "method": "Median of midpoint values from postings with valid salary ranges"
+  },
+  "demand_summary": "Found 30 matching postings for Data Analyst in Hyderabad. The results include 27 distinct employers.",
+  "confidence": "Higher",
+  "evidence_note": "Analysis based on 30 retrieved job postings. Salary statistics use 3 postings with valid salary ranges. Skill counts represent postings containing each skill."
+}
